@@ -1,7 +1,7 @@
 # SUI MUI Project
 
 ## Overview
-SUI MUI is a web application that replicates the front-end design of IncyWincy.in. This project is structured to facilitate both front-end and back-end development using React, Redux, and TypeScript.
+SUI MUI is a web application. This project is structured to facilitate both front-end and back-end development using React, Redux, and TypeScript.
 
 ## Project Structure
 ```
